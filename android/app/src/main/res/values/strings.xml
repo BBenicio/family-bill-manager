@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Faturas da Família</string>
+    <string name="title_activity_main">Faturas da Família</string>
+    <string name="package_name">br.com.familia.faturas</string>
+    <string name="custom_url_scheme">br.com.familia.faturas</string>
+</resources>

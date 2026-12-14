@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+push-server/node_modules/
+
+# Build outputs
+dist/
+push-server/dist/
+tsconfig.tsbuildinfo
+
+# Push server local secrets & runtime store
+push-server/data/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Android / Capacitor build artifacts
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+*.keystore
+*.jks
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
